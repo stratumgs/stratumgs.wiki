@@ -9,3 +9,4 @@ Things to do for a release:
 - Delete release branch
 - Create GitHub release
 - Update versions on Read the Docs
+- Push release to PyPI
